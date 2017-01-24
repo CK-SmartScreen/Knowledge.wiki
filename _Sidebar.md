@@ -1,0 +1,1 @@
+Data Stream Mining: is the process of extracting knowledge structures from continuous, rapid data records.
