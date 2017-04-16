@@ -1,4 +1,4 @@
-* 箭头操作符（->）. 
+**箭头操作符（->)**  
 假设有一个指向类类型对象的指针（或迭代器），下面的表达式相互等价：  
 `(*p).foo;  // dereference p to get an object and fetch its member named foo`   
 `p->foo;    // equivalent way to fetch the foo from the object to which p points`  
