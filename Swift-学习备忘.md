@@ -1,3 +1,6 @@
+# Swift3
+## Actions
+**1. Random value generator**  
 ```
 let array = ["The word Phuket actually means mountain jewel.",
              "Phuket is known for its beaches, in particular Patong which is one of the biggest tourist attractions for the island, there are 36 beaches spanning the island in total.",
@@ -6,6 +9,28 @@ let array = ["The word Phuket actually means mountain jewel.",
 label.text = array[Int(arc4random_uniform(UInt32(array.count)))]
 ```
 
-Timer()
+**1. Timer()**  
 ```
+//how to use timer
 timer = Timer.scheduledTimer(timeInterval: 1.0, target: self, selector: #selector(ViewController.updateTimer), userInfo: nil, repeats: true)
+
+// get the current time/date
+func updateTimer(){   
+        let timerFormatter = DateFormatter()  
+        timerFormatter.timeStyle = .medium
+        label.text = timerFormatter.string(from: Date())
+}
+```
+
+**1. Segment**  
+```
+if textcolourSeg.selectedSegmentIndex == 0 {
+            
+            label.textColor = UIColor.white
+            
+}
+```
+
+
+**1. Slider**  
+`label.font = UIFont(name: "Verdana", size: CGFloat(fontsizeSlider.value))`
