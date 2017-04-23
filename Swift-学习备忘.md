@@ -1,5 +1,5 @@
 # Swift3
-## Actions
+##Section 4: Actions
 **1. Random value generator**  
 ```
 let array = ["The word Phuket actually means mountain jewel.",
