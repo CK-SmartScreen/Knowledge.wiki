@@ -53,3 +53,13 @@ if textcolourSeg.selectedSegmentIndex == 0 {
 
 **1. Slider**  
 `label.font = UIFont(name: "Verdana", size: CGFloat(fontsizeSlider.value))`
+
+**1. guard**
+```
+            guard let text = textField.text, let Fahrenheit = Double(text) else {
+                
+                enterLabel.text = "Please input numbers only!"
+                return
+                
+            }
+```
