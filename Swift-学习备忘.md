@@ -1,8 +1,10 @@
 # Swift3
 
 ## Section 1: Fundation
-**1. Change the keyboard's "return" key into "Done"**
-Create an action with event "Did End On Exit" 
+**1. Change the keyboard's "return" key into "Done"**  
+Create an action with event "Did End On Exit"  
+hide the keyboard after click "Done" button   
+`self.resignFirstResponder()`
 
 ## Section 4: Actions
 **1. Random value generator**  
