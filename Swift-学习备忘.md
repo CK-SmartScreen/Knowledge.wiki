@@ -8,6 +8,8 @@
 设计UI layout & Constrains  
 连接控件Outlet和Action  
 **Standard Editor:**
+编写控件的响应，确保各个控件的点击相应正确，可以暂时没有数据。
+编写数据算法，得出正确数据，输出。
 
 
 ## Section 1: Foundation
