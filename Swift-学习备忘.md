@@ -6,7 +6,7 @@
 **Assistant Editor:**  
 放置空间，设置属性  
 设计UI layout & Constrains  
-连接空间Outlet和Action  
+连接控件Outlet和Action  
 **Standard Editor:**
 
 
