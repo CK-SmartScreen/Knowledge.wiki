@@ -1,6 +1,16 @@
 # Swift3
 
-## Section 1: Fundation
+## 开发过程： 
+1. 创建项目   
+1. 入资源文件  
+**Assistant Editor:**  
+放置空间，设置属性  
+设计UI layout & Constrains  
+连接空间Outlet和Action  
+**Standard Editor:**
+
+
+## Section 1: Foundation
 **1. Change the keyboard's "return" key into "Done"**  
 Create an action with event "Did End On Exit"  
 hide the keyboard after click "Done" button   
