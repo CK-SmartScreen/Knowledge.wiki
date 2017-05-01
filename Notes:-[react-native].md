@@ -1,3 +1,6 @@
+Create a project.
+`react-native init test`
+
 Run in the project folder:
 `npm install --save-dev eslint-config-rallycoding`
 
