@@ -1,11 +1,16 @@
-**1. create a project:**  
-`react-native init test`
-
-**2. install eslint config:**  
-`npm install --save-dev eslint-config-rallycoding`
-
-**3. tell Atom to use eslint:**  
 ```
+**# 1. create a project:**  
+react-native init SimpleApp
+cd SimpleApp
+
+# Install the latest version of react-navigation from npm
+npm install --save react-navigation
+
+
+**# 2. install eslint config:**  
+npm install --save-dev eslint-config-rallycoding
+
+**# 3. tell Atom to use eslint:**  
 cat > .eslintrc
 {
   "rules": {
@@ -16,8 +21,12 @@ cat > .eslintrc
   },
   "extends": "rallycoding"
 }
+# control+D
+
+# Run the new app  
+react-native run-android # or:
+react-native run-ios
 ```
-`control+D`  
 
 **Probs**  
 Passing parameters between parent and child
