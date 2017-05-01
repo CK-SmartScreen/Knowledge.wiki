@@ -1,5 +1,5 @@
 ```
-**# 1. create a project:**  
+# 1. create a project:  
 react-native init SimpleApp
 cd SimpleApp
 
@@ -7,10 +7,10 @@ cd SimpleApp
 npm install --save react-navigation
 
 
-**# 2. install eslint config:**  
+# 2. install eslint config:  
 npm install --save-dev eslint-config-rallycoding
 
-**# 3. tell Atom to use eslint:**  
+# 3. tell Atom to use eslint:  
 cat > .eslintrc
 {
   "rules": {
@@ -27,6 +27,14 @@ cat > .eslintrc
 react-native run-android # or:
 react-native run-ios
 ```
+**Reload emulator on Mac**  
+Android emulator: R+R(two times R) for  
+iOS Simulator: Command⌘ + M  
+
+**Developers options on Mac:**  
+Command⌘ + D iPhone Simulator
+Command⌘ + M Android emulator
+
 
 **Probs**  
 Passing parameters between parent and child
