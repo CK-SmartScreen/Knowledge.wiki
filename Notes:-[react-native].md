@@ -1,15 +1,24 @@
-Create a project.
+**1. create a project:**  
 `react-native init test`
 
-Run in the project folder:
+**2. install eslint config:**  
 `npm install --save-dev eslint-config-rallycoding`
 
-Create a file: .eslintrc in project folder:
+**3. tell Atom to use eslint:**  
 ```
+cat > .eslintrc
 {
+  "rules": {
+    "arrow-body-style": [0, "as-needed"],
+    "react/self-closing-comp": 1,
+    "no-unused-vars": [1, { "vars": "all", "args": "after-used" }],
+    "no-multiple-empty-lines": [1, {"max": 5, "maxEOF": 0}]
+  },
   "extends": "rallycoding"
 }
 ```
+`control+D`  
+
 **Probs**  
 Passing parameters between parent and child
 
