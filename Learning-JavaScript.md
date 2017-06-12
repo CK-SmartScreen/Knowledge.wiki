@@ -4,8 +4,8 @@
 - No other content is load or displayed until All the code inside JavaScript element has been evaluated.
 - JavaScript code should avoid using “</script>”
 - <script xxx /> only accepted in XHTML
-
-- Deferred Scripts
+#### Tag Placement
+#### Deferred Scripts
 
 `<script type=”text/javascript” defer src=”example1.js”></script>`
 
