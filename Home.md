@@ -1,4 +1,3 @@
 **Studying JavaScrip**
 
-- **Chapter 1** [Javascript in HTML]
-[[my internal link|Concepts]]
+- **Chapter 1** [Javascript in HTML](https://github.com/CK-SmartScreen/Knowledge/wiki/Learning-JS-%5BProfessional-JavaScript-for-Web-Developers%5D)
