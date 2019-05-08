@@ -60,3 +60,87 @@ Content in the `<NOSCRIPT>` element will be rendered.
 3. You can defer a script’s execution until after the document has rendered by using the defer attribute. Deferred scripts always execute in the order in which they are speciﬁed.
 4. You can indicate that a script need not wait for other scripts and also not block the document rendering by using the async attribute. Asynchronous scripts are not guaranteed to execute in the order in which they occur in the page.
 5. By using the <noscript> element, you can specify that content is to be shown only if scripting support isn’t available on the browser.
+
+
+# Chapter 3 Language Basics
+
+### SYNTAX
+Identifiers: variable, function, property, or function argument. should use camel case.
+
+#### STATEMENTS
+Code block begins with curly brace ({) and ends with (})
+
+### DATA TYPE
+lossely typed, meaning that a variable can hold any type of data
+var local
+no var global (not recommend)
+define several variables in a single statement, separate each variable with a comma
+
+- five primitive data type:
+Undefined, Null, Boolean, Number, String
+- Typeof Operator not a function so () can be ommited
+typeof message
+typeof(message)
+- undefined type only have one value which is undefined.
+```
+var car;
+var car = undefined;  
+```
+the two statements are the same
+- undefined is a derivative of null so
+`alert(null == undefined);  //true`
+the operator convert its operands for comparison purposes
+- Integer
+1. octal
+var octalNum = 070;
+2. hexadecimal
+var hexNum = 0x23FB;
+- floating-point values
+1. e-notation:
+number (integer or ﬂoating-point) followed by an uppercase or lowercase letter E, followed by the power of 10 to multiply by.
+Floating point values are accurate up to 17 decimal places but far less accurate in arithmetic computations than whole numbers.
+- Nan
+1. Operation involving NaN returnes NaN,
+2. NaN is not equal to any value, including NaN
+`isNaN()`
+- Number Conversions ( from String to Numbers)  
+**Three Method**
+1. function: `Number()`
+```
+var num1 = Number(“Hello world!”);  //NaN
+var num2 = Number(“”);              //0
+var num3 = Number(“000011”);        //11
+var num4 = Number(true);            //1
+```
+2. function: `parseInt()` (alternative to Number())
+```
+var num1 = parseInt(“1234blue”);  //1234
+var num2 = parseInt(“”);          //NaN
+var num3 = parseInt(“0xA”);       //10
+var num4 = parseInt(22.5);        //22
+var num5 = parseInt(“70”);        //70
+var num6 = parseInt(“0xf”);       //15
+```
+
+3. function: `parseFloat("22.34.5") //22.34`
+
+- String
+1. method: length()
+`var age = 11;  var ageLength = age.length()`
+
+2. Convert strings into Numbers
+    - `var age = 11;  var ageLength = age.toString()`
+3. very useful function
+if not sure that a value isn't null or undefined, use String() function
+
+- Object Type
+start out as nonspecific group of data and functionality.
+
+- Operators
+operators typically call the valueOf() and toString method to retrieve a value the can work with.
+
+- Unary operators
+
+
+### STATEMENTS
+### FUNCTION
