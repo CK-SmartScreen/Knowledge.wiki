@@ -5,7 +5,7 @@
 > Python 3.7
 
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+![](https://i.imgur.com/nRNQMdL.png)
 
 ## 问题描述：
 
