@@ -4,6 +4,7 @@
 > Django 2.1.7
 > Python 3.7
 
+![](Django Admin 按月份筛选.assets/1.jpg)
 
 
 ## 问题描述：
