@@ -5,4 +5,4 @@
 
 # Learning Framework7
 **Framework7**
-- **Chapter 1** [Javascript in HTML](https://github.com/CK-SmartScreen/Knowledge/wiki/Framework7\)
+- **Chapter 1** [Javascript in HTML](https://github.com/CK-SmartScreen/Knowledge/wiki/Framework7/)
